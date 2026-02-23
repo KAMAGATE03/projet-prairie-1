@@ -1,0 +1,40 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+h1 {
+    text-align: center;
+    background-color: #b97c3f;
+    border-radius: 10%;
+    margin-top: 10px;
+    padding: 10px;
+    height: min-content;
+}
+
+section {
+    background-color: rgb(237, 232, 232);
+    margin: 40px auto;
+    padding: 40px;
+    max-width: 900px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+section h2 {
+    color: #654321;
+    border-bottom: 2px solid #d2b48c;
+    padding-bottom: 5px;
+    text-align: center;
+}
+
+h1 {
+    text-align: center;
+    font-size: 30px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
